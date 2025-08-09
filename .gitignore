@@ -1,0 +1,8 @@
+# Ignore Python bytecode
+__pycache__/
+
+# Ignore GEMINI LIVE folder
+gl/
+
+# Ignore GEMINI LIVE folder
+.gradio/
